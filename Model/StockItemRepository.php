@@ -30,6 +30,7 @@ use Smile\RetailerOfferInventory\Api\Data\StockItemResultsInterface;
 use Smile\RetailerOfferInventory\Api\Data\StockItemResultsInterfaceFactory;
 use Smile\RetailerOfferInventory\Api\StockItemRepositoryInterface;
 use Smile\RetailerOfferInventory\Model\ResourceModel\Stock\Item as StockItemResourceModel;
+use Smile\RetailerOfferInventory\Model\Stock\Item as StockItem;
 
 /**
  * StockItemRepository  model class
@@ -122,7 +123,7 @@ class StockItemRepository implements StockItemRepositoryInterface
     public function save(Data\StockItemInterface $stockItem): StockItemInterface
     {
         try {
-            /** @var \Magento\Framework\Model\AbstractModel $stockItem */
+            /** @var StockItem $stockItem */
             $this->objectResource->save($stockItem);
         } catch (Exception $e) {
             $msg = new Phrase($e->getMessage());
@@ -168,7 +169,7 @@ class StockItemRepository implements StockItemRepositoryInterface
     public function delete(Data\StockItemInterface $stockItem): bool
     {
         try {
-            /** @var \Magento\Framework\Model\AbstractModel $stockItem */
+            /** @var StockItem $stockItem */
             $this->objectResource->delete($stockItem);
         } catch (Exception $e) {
             $msg = new Phrase($e->getMessage());
