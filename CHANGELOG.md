@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.2.1] - Unreleased
+## [1.2.1] - 2026-12-01
 [1.2.1]: https://github.com/Smile-SA/magento2-module-retailer-offer-inventory/compare/1.2.0...1.2.1
 
 - Supported platforms: Magento 2.4.4 and 2.4.5 only, PHP 8.1
